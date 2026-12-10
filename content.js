@@ -302,9 +302,13 @@
   }
 
   function exportBackup() {
+    const now = new Date();
+    const pad = n => String(n).padStart(2, "0");
+    const timestamp = `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}_${pad(now.getHours())}-${pad(now.getMinutes())}-${pad(now.getSeconds())}`;
+
     const payload = {
       version: 1,
-      exportedAt: new Date().toISOString(),
+      exportedAt: now.toISOString(),
       groups: userGroups,
       cache: rawCache
     };
@@ -312,7 +316,7 @@
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
-    a.download = `youtube-groups-backup-${new Date().toISOString().slice(0, 10)}.json`;
+    a.download = `youtube-groups-backup-${timestamp}.json`;
     a.click();
     URL.revokeObjectURL(url);
     showToast(t("exportSuccess"));
