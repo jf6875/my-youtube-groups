@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "My YouTube Groups",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "author": "jf6875",
   "homepage_url": "https://github.com/jf6875/my-youtube-groups",
   "description": "Lightweight, privacy-friendly YouTube subscription folders in the sidebar with drag-and-drop sorting and JSON backup.",
