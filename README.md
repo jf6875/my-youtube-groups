@@ -1,8 +1,8 @@
 # 📁 My YouTube Groups
 
-<img width="1062" height="580" alt="2026-12-11 02_00_33-PUKEY GODDESS SHOT TRICK OST - Track 8 - VELVET WAKE - YouTube - Brave" src="https://github.com/user-attachments/assets/8923af17-70b0-463c-a197-007fabb04a59" />
+<img width="1100" height="690" alt="2026-12-11 02_16_11-Ave Mujica - ‘S_’ The Way (Official Music Video) - YouTube - Brave" src="https://github.com/user-attachments/assets/e9cc9aee-9362-483c-b7ba-ee67e0f22585" />
 
-<img width="1062" height="580" alt="2026-12-11 01_59_47-PUKEY GODDESS SHOT TRICK OST - Track 8 - VELVET WAKE - YouTube - Brave" src="https://github.com/user-attachments/assets/70b7cb86-0e66-4807-a2ab-a4e52777b023" />
+<img width="1100" height="690" alt="2026-12-11 02_25_47-【Official Music Video】叶有灯 _ MyGO!!!!!【オリジナル楽曲】 - YouTube - Brave" src="https://github.com/user-attachments/assets/b27f48d6-8218-4238-9dc7-362a905fdaf1" />
 
 <p align="center">
   <b><a href="#-english">English</a></b> • <b><a href="#-繁體中文">繁體中文</a></b>
