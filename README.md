@@ -2,6 +2,8 @@
 
 <img width="1062" height="580" alt="2026-12-11 02_00_33-PUKEY GODDESS SHOT TRICK OST - Track 8 - VELVET WAKE - YouTube - Brave" src="https://github.com/user-attachments/assets/8923af17-70b0-463c-a197-007fabb04a59" />
 
+<img width="1062" height="580" alt="2026-12-11 01_59_47-PUKEY GODDESS SHOT TRICK OST - Track 8 - VELVET WAKE - YouTube - Brave" src="https://github.com/user-attachments/assets/70b7cb86-0e66-4807-a2ab-a4e52777b023" />
+
 <p align="center">
   <b><a href="#-english">English</a></b> • <b><a href="#-繁體中文">繁體中文</a></b>
 </p>
@@ -127,5 +129,3 @@ Because I'm not a professional developer:
 ## 📄 License
 
 Distributed under the **MIT License**. Feel free to fork, customize, and submit Pull Requests!
-
-<img width="1062" height="580" alt="2026-12-11 01_59_47-PUKEY GODDESS SHOT TRICK OST - Track 8 - VELVET WAKE - YouTube - Brave" src="https://github.com/user-attachments/assets/70b7cb86-0e66-4807-a2ab-a4e52777b023" />
