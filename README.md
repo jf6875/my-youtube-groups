@@ -14,7 +14,7 @@ No external servers, no tracking, no ads, and no paywalls—100% local and priva
 
 ### ✨ Key Features
 
-- **🪶 Ultra-Lightweight & Zero Bloat:** Only ~60 KB total with zero external dependencies, background service workers, telemetry, or upsell banners.
+- **🍃 Ultra-Lightweight & Zero Bloat:** Only ~60 KB total with zero external dependencies, background service workers, telemetry, or upsell banners.
 - **🎨 Native Dark & Light Theme Support:** Seamlessly adapts to YouTube's **Dark** and **Light** modes with crisp contrast and native styling.
 - **⚡ Instant SPA Navigation:** Clicking any channel triggers YouTube's internal router (`yt-navigate`) for instant page transitions without full browser reloads.
 - **🖐️ Full Drag-and-Drop Sorting:** Reorder folders, reorder channels within a folder, or drag channels directly across folders—your manual order is always preserved.
@@ -72,7 +72,7 @@ Because I'm not a professional developer:
 
 ### ✨ 核心功能特色
 
-- **🪶 極致輕量與零肥大：** 總體積僅約 60 KB，無任何外部依賴套件、背景常駐服務（Service Workers）、遙測追蹤或促銷橫幅。
+- **🍃 極致輕量與零肥大：** 總體積僅約 60 KB，無任何外部依賴套件、背景常駐服務（Service Workers）、遙測追蹤或促銷橫幅。
 - **🎨 原生深淺色雙主題自適應：** 完美支援 YouTube 的**深色**與**淺色**模式，無論白底或黑底都擁有清晰對比與原生質感。
 - **⚡ 毫秒級無刷新換頁（SPA Navigation）：** 點擊任何頻道都會直接觸發 YouTube 內部路由（`yt-navigate`），實現瞬間切換頁面，無需整頁重新載入。
 - **🖐️ 完整拖曳排序：** 自由調整資料夾順序、調整資料夾內的頻道順序，甚至能直接跨資料夾拖曳移動頻道——你的手動排序永遠會被完整保留。
