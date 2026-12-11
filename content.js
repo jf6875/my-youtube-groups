@@ -423,6 +423,18 @@
     const sections = document.querySelector("ytd-app #guide-inner-content #sections");
     if (!sections) return;
 
+    // 1. Preserve scroll positions for the outer guide sidebar and open folders
+    const guideInner = document.getElementById("guide-inner-content");
+    const outerScrollTop = guideInner ? guideInner.scrollTop : 0;
+    const folderScrollMap = {};
+    document.querySelectorAll(".my-yt-folder").forEach(f => {
+      const name = f.dataset.groupName;
+      const list = f.querySelector(".my-yt-channel-list");
+      if (name && list && list.scrollTop > 0) {
+        folderScrollMap[name] = list.scrollTop;
+      }
+    });
+
     let container = document.getElementById("my-yt-groups");
     if (!container) {
       container = document.createElement("div");
@@ -500,6 +512,18 @@
     container.append(searchInput, groupsWrapper);
     renderGroupsList(groupsWrapper);
 
+    // 2. Restore previously saved scroll positions
+    document.querySelectorAll(".my-yt-folder").forEach(f => {
+      const name = f.dataset.groupName;
+      const list = f.querySelector(".my-yt-channel-list");
+      if (name && list && folderScrollMap[name]) {
+        list.scrollTop = folderScrollMap[name];
+      }
+    });
+    if (guideInner && outerScrollTop > 0) {
+      guideInner.scrollTop = outerScrollTop;
+    }
+
     if (activeIsSearch) {
       searchInput.focus();
       if (cursorPos !== null) searchInput.setSelectionRange(cursorPos, cursorPos);
@@ -539,6 +563,7 @@
 
       const folder = document.createElement("div");
       folder.className = `my-yt-folder${isOpen ? " open" : ""}`;
+	  folder.dataset.groupName = groupName;
 
       const title = document.createElement("div");
       title.className = "my-yt-folder-title";
