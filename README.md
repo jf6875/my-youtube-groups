@@ -55,6 +55,7 @@ No external servers, no tracking, no ads, and no paywalls—100% local and priva
 - **Add/Remove Channels:** Visit any channel page or video watch page and click the **`📁 Group ▾`** button next to the Subscribe button.
 - **Create a Folder:** Click **`➕`** in the sidebar header or type a new folder name at the bottom of the **`📁 Group ▾`** dropdown menu.
 - **Keep Your Folder Safe:** Since this extension is loaded in Developer Mode, keep the folder in a permanent location on your drive.
+- **⚠️ Back Up Regularly (`📤`):** All folder data is stored locally in your browser's site storage (`localStorage`). Clearing browser **Cookies & Site Data** (or using system cleaner tools) will wipe your folders—remember to click **`📤`** occasionally to save a `.json` backup!
 
 ### 🤖 About This Project (Pure AI Collaboration)
 
@@ -113,6 +114,7 @@ Because I'm not a professional developer:
 - **新增 / 移除頻道：** 進入任何頻道主頁或影片觀看頁面，點擊「訂閱」按鈕旁邊的 **`📁 分組 ▾`（`📁 Group ▾`）** 按鈕即可勾選歸類。
 - **建立新資料夾：** 點擊側邊欄標題列的 **`➕`** 圖示，或在 **`📁 分組 ▾`** 下拉選單最下方直接輸入新資料夾名稱。
 - **妥善保留專案資料夾：** 由於此擴充功能是透過「開發人員模式」載入，請將專案資料夾存放在電腦硬碟的固定位置（載入後請勿刪除或移動該資料夾）。
+- **⚠️ 記得定期匯出備份（`📤`）：** 所有分組資料皆儲存在瀏覽器的本地網站空間（`localStorage`）中。若清除瀏覽器的**「Cookie 與其他網站資料」**或使用一鍵清理軟體，分組將會被一併清空——強烈建議每次大整理後順手點擊 **`📤`** 下載 `.json` 備份檔保平安！
 
 ### 🤖 關於本專案（純 AI 協作誕生）
 
